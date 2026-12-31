@@ -1,0 +1,7 @@
+block
+blocked
+stuck
+hello
+print
+like
+python

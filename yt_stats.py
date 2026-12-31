@@ -18,7 +18,9 @@ class YTstats:
             "part": "id",           # Spart Datenmenge, da nur die ID benötigt wird
             "q": query,
             "type": "video",        # Wichtig: Schließt Kanäle und Playlists aus
+            "eventType": "live",
             "maxResults": maxItems,
+            "relevanceLanguage": "EN",
             "key": self.api_key
         }
         response = requests.get(url, params=params)
@@ -159,6 +161,4 @@ class YTstats:
 
         filename = filename + '.json'
         with open(filename, 'w') as f:
-            json.dump(self.video_id, f, indent=4)
-        
-        print('file dumped to', filename)
+            json.dump(self.video_id, f, indent=2)
